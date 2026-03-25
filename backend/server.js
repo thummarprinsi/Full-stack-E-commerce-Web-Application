@@ -20,6 +20,7 @@ import { apiLimiter } from "./Middleware/rateLimiter.js"
 
 dotenv.config()
 const app = express()
+app.set("trust proxy", 1);
 app.use(
   helmet({
     crossOriginResourcePolicy: { policy: "cross-origin" },
