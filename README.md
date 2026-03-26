@@ -118,7 +118,7 @@ mern-ecommerce-project
 ### 1️⃣ Clone Repository
 
 ```
-git clone https://github.com/your-username/mern-ecommerce-project.git
+git clone https://github.com/thummarprinsi/Full-stack-E-commerce-Web-Application.git
 ```
 
 ---
@@ -210,7 +210,7 @@ npm run dev
 
 ## 🔗 Live Demo
 
-*Add your deployed link here*
+* https://full-stack-e-commerce-web-applicati-iota.vercel.app
 
 ---
 
